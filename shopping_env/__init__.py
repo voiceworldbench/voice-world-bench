@@ -1,0 +1,1 @@
+# Shopping environment package marker.

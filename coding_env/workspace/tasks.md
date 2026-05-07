@@ -1,0 +1,2 @@
+- rotate logs
+- update dashboard
