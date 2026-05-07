@@ -1,0 +1,13 @@
+amazon-transcribe
+boto3
+fastmcp
+flask
+google-adk
+google-cloud-speech
+google-cloud-texttospeech
+google-genai
+httpx
+openai
+pytest
+python-dotenv
+websockets

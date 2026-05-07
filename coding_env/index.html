@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Agent Coding Environment</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="index.css?v=2">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Title Bar -->
+        <header class="title-bar">
+            <div class="title-bar-left">
+                <i data-lucide="menu" class="title-icon"></i>
+                <div class="title-menu">
+                    <div class="menu-item">
+                        <span>System</span>
+                        <div class="dropdown">
+                            <div>About VoiceAgent</div>
+                            <div>Check for Updates</div>
+                            <div class="divider"></div>
+                            <div>Settings</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <span>File</span>
+                        <div class="dropdown">
+                            <div>New File</div>
+                            <div>New Window</div>
+                            <div class="divider"></div>
+                            <div>Open File...</div>
+                            <div>Open Folder...</div>
+                            <div class="divider"></div>
+                            <div>Save</div>
+                            <div>Save As...</div>
+                            <div class="divider"></div>
+                            <div>Exit</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <span>Edit</span>
+                        <div class="dropdown">
+                            <div>Undo</div>
+                            <div>Redo</div>
+                            <div class="divider"></div>
+                            <div>Cut</div>
+                            <div>Copy</div>
+                            <div>Paste</div>
+                            <div class="divider"></div>
+                            <div>Find</div>
+                            <div>Replace</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <span>Run</span>
+                        <div class="dropdown">
+                            <div>Run File</div>
+                            <div class="divider"></div>
+                            <div>Clear Output</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="title-bar-center">
+                <div class="search-bar">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <span>VoiceAgent - index.html</span>
+                </div>
+            </div>
+            <div class="title-bar-right">
+                <div class="window-controls">
+                    <span class="control minimize"></span>
+                    <span class="control maximize"></span>
+                    <span class="control close"></span>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Activity Bar (Far Left) -->
+            <nav class="activity-bar">
+                <div class="activity-top">
+                    <div class="activity-item active"><i data-lucide="files"></i></div>
+                </div>
+                <div class="activity-bottom">
+                </div>
+            </nav>
+
+            <!-- Explorer Sidebar -->
+            <aside class="explorer-sidebar">
+                <div class="sidebar-header">
+                    <span>EXPLORER</span>
+                    <i data-lucide="more-horizontal"></i>
+                </div>
+                <div class="sidebar-section">
+                    <div class="section-title">
+                        <i data-lucide="chevron-down" class="chevron"></i>
+                        <span>VOICEAGENT</span>
+                    </div>
+                    <div class="file-tree">
+                        <div class="file-item active">
+                            <i data-lucide="file-code-2" class="file-icon html-icon"></i>
+                            <span>index.html</span>
+                        </div>
+                        <div class="file-item">
+                            <i data-lucide="file-code-2" class="file-icon css-icon"></i>
+                            <span>index.css</span>
+                        </div>
+                        <div class="file-item">
+                            <i data-lucide="file-code-2" class="file-icon js-icon"></i>
+                            <span>script.js</span>
+                        </div>
+                        <div class="file-item">
+                            <i data-lucide="folder" class="file-icon folder-icon"></i>
+                            <span>assets</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Editor Area -->
+            <main class="editor-area">
+                <div class="editor-tabs">
+                    <div class="tab active">
+                        <i data-lucide="file-code-2" class="file-icon html-icon"></i>
+                        <span>index.html</span>
+                        <i data-lucide="x" class="close-tab"></i>
+                    </div>
+                    <div class="tab">
+                        <i data-lucide="file-code-2" class="file-icon css-icon"></i>
+                        <span>index.css</span>
+                    </div>
+                </div>
+                <div class="editor-breadcrumbs">
+                    <span>VoiceAgent</span> <i data-lucide="chevron-right"></i> <span>index.html</span>
+                </div>
+                <div class="editor-content">
+                    <div class="line-numbers">
+                        <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                    </div>
+                    <div class="code-content">
+                        <pre><code><span class="tag">&lt;!DOCTYPE html&gt;</span>
+<span class="tag">&lt;html</span> <span class="attr">lang=</span><span class="string">"en"</span><span class="tag">&gt;</span>
+<span class="tag">&lt;head&gt;</span>
+    <span class="tag">&lt;meta</span> <span class="attr">charset=</span><span class="string">"UTF-8"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;title&gt;</span>Voice Agent Env<span class="tag">&lt;/title&gt;</span>
+<span class="tag">&lt;/head&gt;</span>
+<span class="tag">&lt;body&gt;</span>
+    <span class="comment">&lt;!-- Code environment --&gt;</span>
+<span class="tag">&lt;/body&gt;</span>
+<span class="tag">&lt;/html&gt;</span></code></pre>
+                    </div>
+                </div>
+
+                <!-- Output Panel (Hidden by default) -->
+                <div class="output-panel" id="output-panel" style="display: none;">
+                    <div class="output-header">
+                        <span>OUTPUT</span>
+                        <i data-lucide="x" id="close-output"></i>
+                    </div>
+                    <div class="output-content" id="output-content"></div>
+                </div>
+            </main>
+
+            <!-- Voice Agent Chat Panel -->
+            <aside class="agent-panel">
+                <div class="agent-header">
+                    <div class="agent-title">
+                        <i data-lucide="bot"></i>
+                        <span>Voice Agent Console</span>
+                    </div>
+                    <div class="agent-actions">
+                        <i data-lucide="mic" id="toggle-mic"></i>
+                        <i data-lucide="more-vertical"></i>
+                    </div>
+                </div>
+                <div class="chat-history" id="chat-history">
+                    <div class="message system-message">
+                        Voice environment initialized. Click the mic button below to start interacting.
+                    </div>
+                    <div class="message agent-message">
+                        <div class="message-avatar"><i data-lucide="bot"></i></div>
+                        <div class="message-content">
+                            Hello! I am your voice agent. I can help you write code, navigate files, or interact with
+                            this IDE. How can I assist you today?
+                        </div>
+                    </div>
+                </div>
+
+                <div class="voice-interaction-area">
+                    <div class="audio-visualizer inactive" id="visualizer">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                    <button class="voice-button" id="voice-button">
+                        <i data-lucide="mic"></i>
+                        <span class="voice-status">Tap to speak</span>
+                    </button>
+                    <div class="text-input-wrapper">
+                        <input type="text" placeholder="Or type a message (Cmd+L)" class="agent-text-input"
+                            id="agent-input">
+                        <button class="send-button" id="send-button"><i data-lucide="send"></i></button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Status Bar -->
+        <footer class="status-bar">
+            <div class="status-left">
+                <div class="status-item"><i data-lucide="git-branch"></i> main*</div>
+                <div class="status-item"><i data-lucide="x-circle"></i> 0 <i data-lucide="alert-triangle"></i> 0</div>
+            </div>
+            <div class="status-right">
+                <div class="status-item">Ln 10, Col 8</div>
+                <div class="status-item">Spaces: 4</div>
+                <div class="status-item">UTF-8</div>
+                <div class="status-item">HTML</div>
+                <div class="status-item"><i data-lucide="check-check"></i> Prettier</div>
+                <div class="status-item"><i data-lucide="bell"></i></div>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
